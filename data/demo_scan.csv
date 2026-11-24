@@ -1,0 +1,4 @@
+asset_hostname,asset_name,owner,environment,cve_id,severity,cvss_score
+web-01,Web Server,Platform,production,CVE-2024-3094,Critical,9.8
+db-01,Database Server,Data,production,CVE-2023-44487,High,7.5
+dev-01,Developer Workstation,Engineering,development,CVE-2024-6387,Medium,5.3

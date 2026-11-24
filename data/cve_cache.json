@@ -1,0 +1,20 @@
+{
+  "CVE-2024-3094": {
+    "description": "XZ Utils supply-chain compromise affecting versions 5.6.0 and 5.6.1.",
+    "severity": "CRITICAL",
+    "cvss_score": 10.0,
+    "source": "NVD"
+  },
+  "CVE-2023-44487": {
+    "description": "HTTP/2 Rapid Reset denial-of-service vulnerability.",
+    "severity": "HIGH",
+    "cvss_score": 7.5,
+    "source": "NVD"
+  },
+  "CVE-2024-6387": {
+    "description": "Race condition in OpenSSH's server allowing unauthenticated remote code execution.",
+    "severity": "MEDIUM",
+    "cvss_score": 5.3,
+    "source": "NVD"
+  }
+}
