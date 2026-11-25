@@ -24,3 +24,4 @@ Thumbs.db
 *.pid
 
 vuln.db
+*.db
