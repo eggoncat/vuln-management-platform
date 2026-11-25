@@ -1,205 +1,205 @@
-hostname,ip,os,environment,application,owner,cve_id,cvss,severity,port,status,detected_date,due_date
-db-dev-09.lab,10.50.3.146,RHEL 9,DEV,Customer Portal,Web Team,CVE-2019-9162,7.8,High,80,Open,2026-10-25,2026-11-08
-web-dev-49.lab,10.50.9.90,Windows Server 2022,DEV,Inventory Service,Operations,CVE-2023-44022,9.8,Critical,443,Open,2026-11-23,2026-11-30
-api-dev-37.lab,10.50.1.113,Windows Server 2022,DEV,Customer Portal,Web Team,CVE-2019-1991,8.8,High,80,In Progress,2026-11-19,2026-12-03
-web-uat-33.lab,10.50.4.81,Debian 12,UAT,Reporting Tool,Data Team,CVE-2019-9032,7.5,High,22,Verified,2026-11-15,2026-11-29
-api-prod-05.lab,10.50.6.157,RHEL 9,PROD,HR System,Corporate IT,CVE-2019-9029,7.5,High,445,Open,2026-10-31,2026-11-14
-db-dev-29.lab,10.50.6.122,Debian 12,DEV,Inventory Service,Operations,CVE-2020-16142,3.5,Low,443,Open,2026-10-09,2026-12-08
-db-prod-42.lab,10.50.3.107,Ubuntu 24.04,PROD,Customer Portal,Web Team,CVE-2020-15649,5.5,Medium,3306,In Progress,2026-11-23,2026-12-23
-db-uat-36.lab,10.50.8.231,Ubuntu 24.04,UAT,Inventory Service,Operations,CVE-2019-9162,7.8,High,80,In Progress,2026-09-25,2026-10-09
-db-dev-09.lab,10.50.3.146,RHEL 9,DEV,Customer Portal,Web Team,CVE-2019-9032,7.5,High,22,Resolved,2026-11-16,2026-11-30
-web-uat-48.lab,10.50.4.158,Ubuntu 24.04,UAT,Reporting Tool,Data Team,CVE-2020-1968,3.7,Low,8080,Open,2026-11-14,2027-01-13
-db-prod-39.lab,10.50.5.128,RHEL 9,PROD,Payment API,Payments Team,CVE-2018-5819,7.5,High,22,Open,2026-10-09,2026-10-23
-web-prod-44.lab,10.50.4.24,Ubuntu 24.04,PROD,HR System,Corporate IT,CVE-2019-9032,7.5,High,22,Open,2026-10-22,2026-11-05
-db-dev-04.lab,10.50.2.246,Debian 12,DEV,Reporting Tool,Data Team,CVE-2023-44019,9.8,Critical,80,Open,2026-10-14,2026-10-21
-api-prod-01.lab,10.50.6.81,RHEL 9,PROD,Inventory Service,Operations,CVE-2020-16266,5.4,Medium,3306,Open,2026-10-05,2026-11-04
-web-prod-17.lab,10.50.7.162,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2018-20146,7.8,High,5432,Open,2026-10-07,2026-10-21
-api-dev-46.lab,10.50.1.140,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2020-0248,5.5,Medium,5432,Open,2026-10-19,2026-11-18
-api-prod-05.lab,10.50.6.157,RHEL 9,PROD,HR System,Corporate IT,CVE-2018-20063,8.8,High,22,Open,2026-10-20,2026-11-03
-db-uat-36.lab,10.50.8.231,Ubuntu 24.04,UAT,Inventory Service,Operations,CVE-2018-20063,8.8,High,22,Open,2026-10-27,2026-11-10
-db-dev-20.lab,10.50.5.121,RHEL 9,DEV,Customer Portal,Web Team,CVE-2020-15071,6.1,Medium,22,Verified,2026-09-27,2026-10-27
-db-uat-03.lab,10.50.5.216,Ubuntu 24.04,UAT,Reporting Tool,Data Team,CVE-2020-2231,5.4,Medium,3306,In Progress,2026-11-10,2026-12-10
-db-uat-43.lab,10.50.5.118,Debian 12,UAT,Inventory Service,Operations,CVE-2019-1991,8.8,High,80,Resolved,2026-11-01,2026-11-15
-api-prod-16.lab,10.50.2.203,Ubuntu 24.04,PROD,Inventory Service,Operations,CVE-2018-20146,7.8,High,5432,Resolved,2026-10-03,2026-10-17
-db-uat-12.lab,10.50.2.64,Windows Server 2022,UAT,HR System,Corporate IT,CVE-2020-16266,5.4,Medium,3306,Verified,2026-10-04,2026-11-03
-db-uat-43.lab,10.50.5.118,Debian 12,UAT,Inventory Service,Operations,CVE-2019-9029,7.5,High,445,Open,2026-11-06,2026-11-20
-db-dev-45.lab,10.50.1.159,Debian 12,DEV,Customer Portal,Web Team,CVE-2019-1991,8.8,High,80,Resolved,2026-10-30,2026-11-13
-api-dev-31.lab,10.50.4.11,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2018-5818,7.5,High,3306,Resolved,2026-11-11,2026-11-25
-web-prod-30.lab,10.50.2.96,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2020-2231,5.4,Medium,3306,Resolved,2026-11-04,2026-12-04
-api-dev-15.lab,10.50.7.102,RHEL 9,DEV,Inventory Service,Operations,CVE-2018-5818,7.5,High,3306,In Progress,2026-11-22,2026-12-06
-api-prod-26.lab,10.50.2.204,RHEL 9,PROD,Inventory Service,Operations,CVE-2020-16266,5.4,Medium,3306,Resolved,2026-11-06,2026-12-06
-api-prod-50.lab,10.50.4.77,Debian 12,PROD,HR System,Corporate IT,CVE-2018-13900,7.8,High,22,In Progress,2026-11-01,2026-11-15
-api-prod-26.lab,10.50.2.204,RHEL 9,PROD,Inventory Service,Operations,CVE-2020-16142,3.5,Low,443,Verified,2026-11-02,2027-01-01
-db-dev-08.lab,10.50.6.100,RHEL 9,DEV,Payment API,Payments Team,CVE-2019-9032,7.5,High,22,In Progress,2026-11-12,2026-11-26
-web-prod-17.lab,10.50.7.162,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2023-43893,9.8,Critical,22,In Progress,2026-11-17,2026-11-24
-db-prod-23.lab,10.50.9.209,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2020-2234,6.5,Medium,80,In Progress,2026-10-27,2026-11-26
-web-uat-33.lab,10.50.4.81,Debian 12,UAT,Reporting Tool,Data Team,CVE-2019-1659,7.4,High,80,Resolved,2026-10-30,2026-11-13
-api-prod-13.lab,10.50.7.236,Debian 12,PROD,Inventory Service,Operations,CVE-2019-9032,7.5,High,22,In Progress,2026-11-21,2026-12-05
-api-prod-01.lab,10.50.6.81,RHEL 9,PROD,Inventory Service,Operations,CVE-2020-15649,5.5,Medium,3306,Resolved,2026-09-25,2026-10-25
-web-prod-44.lab,10.50.4.24,Ubuntu 24.04,PROD,HR System,Corporate IT,CVE-2019-9143,8.8,High,3306,Open,2026-10-31,2026-11-14
-db-uat-43.lab,10.50.5.118,Debian 12,UAT,Inventory Service,Operations,CVE-2020-16266,5.4,Medium,3306,Open,2026-10-15,2026-11-14
-db-dev-08.lab,10.50.6.100,RHEL 9,DEV,Payment API,Payments Team,CVE-2019-9162,7.8,High,80,Open,2026-10-22,2026-11-05
-api-prod-27.lab,10.50.9.52,Windows Server 2022,PROD,Inventory Service,Operations,CVE-2020-2234,6.5,Medium,80,In Progress,2026-10-29,2026-11-28
-api-prod-13.lab,10.50.7.236,Debian 12,PROD,Inventory Service,Operations,CVE-2020-16275,6.1,Medium,5432,Verified,2026-10-12,2026-11-11
-web-prod-44.lab,10.50.4.24,Ubuntu 24.04,PROD,HR System,Corporate IT,CVE-2019-9182,8.8,High,5432,In Progress,2026-10-15,2026-10-29
-api-prod-26.lab,10.50.2.204,RHEL 9,PROD,Inventory Service,Operations,CVE-2020-1968,3.7,Low,8080,Open,2026-10-01,2026-11-30
-api-dev-28.lab,10.50.4.247,RHEL 9,DEV,Inventory Service,Operations,CVE-2020-15731,3.2,Low,22,In Progress,2026-10-16,2026-12-15
-web-prod-30.lab,10.50.2.96,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2020-4533,6.1,Medium,5432,In Progress,2026-10-26,2026-11-25
-web-uat-33.lab,10.50.4.81,Debian 12,UAT,Reporting Tool,Data Team,CVE-2020-6297,4.4,Medium,445,Verified,2026-10-04,2026-11-03
-web-uat-48.lab,10.50.4.158,Ubuntu 24.04,UAT,Reporting Tool,Data Team,CVE-2018-20146,7.8,High,5432,Open,2026-10-12,2026-10-26
-web-uat-33.lab,10.50.4.81,Debian 12,UAT,Reporting Tool,Data Team,CVE-2020-16266,5.4,Medium,3306,Resolved,2026-11-18,2026-12-18
-web-dev-49.lab,10.50.9.90,Windows Server 2022,DEV,Inventory Service,Operations,CVE-2019-9029,7.5,High,445,Open,2026-10-11,2026-10-25
-api-prod-13.lab,10.50.7.236,Debian 12,PROD,Inventory Service,Operations,CVE-2018-20063,8.8,High,22,Open,2026-11-22,2026-12-06
-api-dev-31.lab,10.50.4.11,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2023-44022,9.8,Critical,443,Open,2026-10-25,2026-11-01
-web-prod-41.lab,10.50.7.134,Debian 12,PROD,Payment API,Payments Team,CVE-2020-26807,3.3,Low,8080,In Progress,2026-11-11,2027-01-10
-web-uat-25.lab,10.50.4.234,Ubuntu 24.04,UAT,Customer Portal,Web Team,CVE-2020-15064,4.3,Medium,80,Open,2026-10-29,2026-11-28
-db-prod-42.lab,10.50.3.107,Ubuntu 24.04,PROD,Customer Portal,Web Team,CVE-2023-42462,7.7,High,5432,Resolved,2026-09-27,2026-10-11
-api-prod-50.lab,10.50.4.77,Debian 12,PROD,HR System,Corporate IT,CVE-2019-1991,8.8,High,80,Open,2026-10-05,2026-10-19
-db-uat-12.lab,10.50.2.64,Windows Server 2022,UAT,HR System,Corporate IT,CVE-2020-15649,5.5,Medium,3306,Open,2026-10-25,2026-11-24
-api-prod-16.lab,10.50.2.203,Ubuntu 24.04,PROD,Inventory Service,Operations,CVE-2019-1659,7.4,High,80,Open,2026-10-25,2026-11-08
-web-prod-30.lab,10.50.2.96,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2020-15649,5.5,Medium,3306,In Progress,2026-10-19,2026-11-18
-web-dev-49.lab,10.50.9.90,Windows Server 2022,DEV,Inventory Service,Operations,CVE-2020-4533,6.1,Medium,5432,Resolved,2026-10-15,2026-11-14
-web-uat-33.lab,10.50.4.81,Debian 12,UAT,Reporting Tool,Data Team,CVE-2020-0248,5.5,Medium,5432,Verified,2026-10-01,2026-10-31
-db-dev-29.lab,10.50.6.122,Debian 12,DEV,Inventory Service,Operations,CVE-2018-20146,7.8,High,5432,Resolved,2026-10-07,2026-10-21
-db-dev-29.lab,10.50.6.122,Debian 12,DEV,Inventory Service,Operations,CVE-2019-9032,7.5,High,22,Open,2026-10-06,2026-10-20
-web-prod-41.lab,10.50.7.134,Debian 12,PROD,Payment API,Payments Team,CVE-2018-13900,7.8,High,22,Resolved,2026-10-05,2026-10-19
-api-dev-32.lab,10.50.4.27,Ubuntu 24.04,DEV,Customer Portal,Web Team,CVE-2019-9029,7.5,High,445,Open,2026-11-06,2026-11-20
-api-dev-46.lab,10.50.1.140,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2019-9199,8.8,High,22,Open,2026-11-08,2026-11-22
-web-uat-21.lab,10.50.9.205,RHEL 9,UAT,HR System,Corporate IT,CVE-2020-16142,3.5,Low,443,Open,2026-11-18,2027-01-17
-api-dev-15.lab,10.50.7.102,RHEL 9,DEV,Inventory Service,Operations,CVE-2020-17480,6.1,Medium,3306,Open,2026-10-10,2026-11-09
-db-prod-14.lab,10.50.4.200,Windows Server 2022,PROD,Payment API,Payments Team,CVE-2023-44022,9.8,Critical,443,Open,2026-10-28,2026-11-04
-web-uat-35.lab,10.50.2.178,Debian 12,UAT,Customer Portal,Web Team,CVE-2020-17364,6.1,Medium,3306,Open,2026-10-28,2026-11-27
-api-prod-27.lab,10.50.9.52,Windows Server 2022,PROD,Inventory Service,Operations,CVE-2020-17480,6.1,Medium,3306,Resolved,2026-09-27,2026-10-27
-db-dev-45.lab,10.50.1.159,Debian 12,DEV,Customer Portal,Web Team,CVE-2021-38243,9.8,Critical,22,Resolved,2026-09-30,2026-10-07
-api-dev-37.lab,10.50.1.113,Windows Server 2022,DEV,Customer Portal,Web Team,CVE-2020-17480,6.1,Medium,3306,Open,2026-10-24,2026-11-23
-db-prod-23.lab,10.50.9.209,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2019-9162,7.8,High,80,Open,2026-10-06,2026-10-20
-api-prod-27.lab,10.50.9.52,Windows Server 2022,PROD,Inventory Service,Operations,CVE-2020-16142,3.5,Low,443,In Progress,2026-10-07,2026-12-06
-db-prod-39.lab,10.50.5.128,RHEL 9,PROD,Payment API,Payments Team,CVE-2018-5818,7.5,High,3306,Open,2026-10-23,2026-11-06
-api-dev-28.lab,10.50.4.247,RHEL 9,DEV,Inventory Service,Operations,CVE-2020-15064,4.3,Medium,80,Open,2026-11-22,2026-12-22
-db-uat-43.lab,10.50.5.118,Debian 12,UAT,Inventory Service,Operations,CVE-2020-15829,5.3,Medium,80,Open,2026-10-08,2026-11-07
-db-prod-40.lab,10.50.2.22,Ubuntu 24.04,PROD,Reporting Tool,Data Team,CVE-2020-16142,3.5,Low,443,Verified,2026-11-22,2027-01-21
-web-prod-38.lab,10.50.4.147,Debian 12,PROD,Payment API,Payments Team,CVE-2020-26807,3.3,Low,8080,Open,2026-10-12,2026-12-11
-db-prod-42.lab,10.50.3.107,Ubuntu 24.04,PROD,Customer Portal,Web Team,CVE-2020-0248,5.5,Medium,5432,Resolved,2026-11-15,2026-12-15
-db-uat-12.lab,10.50.2.64,Windows Server 2022,UAT,HR System,Corporate IT,CVE-2023-44170,9.8,Critical,5432,Open,2026-11-07,2026-11-14
-db-prod-14.lab,10.50.4.200,Windows Server 2022,PROD,Payment API,Payments Team,CVE-2020-17364,6.1,Medium,3306,Open,2026-11-03,2026-12-03
-web-uat-25.lab,10.50.4.234,Ubuntu 24.04,UAT,Customer Portal,Web Team,CVE-2018-13900,7.8,High,22,Verified,2026-10-06,2026-10-20
-web-dev-06.lab,10.50.4.207,Windows Server 2022,DEV,Customer Portal,Web Team,CVE-2020-6297,4.4,Medium,445,In Progress,2026-11-22,2026-12-22
-db-dev-04.lab,10.50.2.246,Debian 12,DEV,Reporting Tool,Data Team,CVE-2020-2231,5.4,Medium,3306,In Progress,2026-11-09,2026-12-09
-api-prod-50.lab,10.50.4.77,Debian 12,PROD,HR System,Corporate IT,CVE-2023-43893,9.8,Critical,22,Open,2026-10-06,2026-10-13
-api-prod-16.lab,10.50.2.203,Ubuntu 24.04,PROD,Inventory Service,Operations,CVE-2019-9143,8.8,High,3306,Open,2026-10-01,2026-10-15
-db-prod-10.lab,10.50.5.246,RHEL 9,PROD,Inventory Service,Operations,CVE-2019-9029,7.5,High,445,Open,2026-11-15,2026-11-29
-db-dev-08.lab,10.50.6.100,RHEL 9,DEV,Payment API,Payments Team,CVE-2020-26807,3.3,Low,8080,Open,2026-11-10,2027-01-09
-web-prod-17.lab,10.50.7.162,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2020-15071,6.1,Medium,22,In Progress,2026-11-13,2026-12-13
-web-uat-48.lab,10.50.4.158,Ubuntu 24.04,UAT,Reporting Tool,Data Team,CVE-2019-1659,7.4,High,80,Resolved,2026-10-05,2026-10-19
-db-dev-20.lab,10.50.5.121,RHEL 9,DEV,Customer Portal,Web Team,CVE-2019-1991,8.8,High,80,Open,2026-10-17,2026-10-31
-db-dev-20.lab,10.50.5.121,RHEL 9,DEV,Customer Portal,Web Team,CVE-2020-26807,3.3,Low,8080,Verified,2026-10-11,2026-12-10
-web-uat-25.lab,10.50.4.234,Ubuntu 24.04,UAT,Customer Portal,Web Team,CVE-2020-15829,5.3,Medium,80,Open,2026-10-09,2026-11-08
-web-prod-38.lab,10.50.4.147,Debian 12,PROD,Payment API,Payments Team,CVE-2019-9029,7.5,High,445,In Progress,2026-11-17,2026-12-01
-db-dev-20.lab,10.50.5.121,RHEL 9,DEV,Customer Portal,Web Team,CVE-2019-1659,7.4,High,80,Verified,2026-10-04,2026-10-18
-web-uat-35.lab,10.50.2.178,Debian 12,UAT,Customer Portal,Web Team,CVE-2020-0248,5.5,Medium,5432,Open,2026-10-12,2026-11-11
-api-prod-01.lab,10.50.6.81,RHEL 9,PROD,Inventory Service,Operations,CVE-2020-16275,6.1,Medium,5432,Open,2026-10-02,2026-11-01
-api-dev-28.lab,10.50.4.247,RHEL 9,DEV,Inventory Service,Operations,CVE-2020-15071,6.1,Medium,22,Resolved,2026-10-14,2026-11-13
-web-prod-30.lab,10.50.2.96,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2018-20063,8.8,High,22,Open,2026-10-27,2026-11-10
-api-prod-34.lab,10.50.8.72,Debian 12,PROD,Payment API,Payments Team,CVE-2018-13900,7.8,High,22,Resolved,2026-10-15,2026-10-29
-web-uat-35.lab,10.50.2.178,Debian 12,UAT,Customer Portal,Web Team,CVE-2020-6297,4.4,Medium,445,Open,2026-10-25,2026-11-24
-web-prod-47.lab,10.50.2.182,RHEL 9,PROD,Reporting Tool,Data Team,CVE-2020-15731,3.2,Low,22,Open,2026-11-06,2027-01-05
-api-prod-16.lab,10.50.2.203,Ubuntu 24.04,PROD,Inventory Service,Operations,CVE-2023-44019,9.8,Critical,80,Resolved,2026-11-06,2026-11-13
-api-prod-16.lab,10.50.2.203,Ubuntu 24.04,PROD,Inventory Service,Operations,CVE-2020-17364,6.1,Medium,3306,In Progress,2026-10-18,2026-11-17
-web-uat-25.lab,10.50.4.234,Ubuntu 24.04,UAT,Customer Portal,Web Team,CVE-2020-16266,5.4,Medium,3306,Open,2026-11-22,2026-12-22
-web-uat-21.lab,10.50.9.205,RHEL 9,UAT,HR System,Corporate IT,CVE-2019-9182,8.8,High,5432,Open,2026-10-23,2026-11-06
-web-prod-17.lab,10.50.7.162,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2020-16266,5.4,Medium,3306,Resolved,2026-11-06,2026-12-06
-db-dev-45.lab,10.50.1.159,Debian 12,DEV,Customer Portal,Web Team,CVE-2018-13900,7.8,High,22,Open,2026-10-19,2026-11-02
-api-prod-13.lab,10.50.7.236,Debian 12,PROD,Inventory Service,Operations,CVE-2023-44019,9.8,Critical,80,In Progress,2026-11-08,2026-11-15
-api-dev-32.lab,10.50.4.27,Ubuntu 24.04,DEV,Customer Portal,Web Team,CVE-2020-1968,3.7,Low,8080,Open,2026-10-06,2026-12-05
-api-dev-31.lab,10.50.4.11,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2020-15064,4.3,Medium,80,Resolved,2026-10-26,2026-11-25
-api-dev-15.lab,10.50.7.102,RHEL 9,DEV,Inventory Service,Operations,CVE-2020-15829,5.3,Medium,80,Open,2026-10-10,2026-11-09
-db-uat-43.lab,10.50.5.118,Debian 12,UAT,Inventory Service,Operations,CVE-2020-15731,3.2,Low,22,Open,2026-10-31,2026-12-30
-api-prod-34.lab,10.50.8.72,Debian 12,PROD,Payment API,Payments Team,CVE-2020-2231,5.4,Medium,3306,Verified,2026-10-27,2026-11-26
-db-uat-36.lab,10.50.8.231,Ubuntu 24.04,UAT,Inventory Service,Operations,CVE-2020-16266,5.4,Medium,3306,In Progress,2026-11-01,2026-12-01
-db-uat-18.lab,10.50.8.145,Windows Server 2022,UAT,Reporting Tool,Data Team,CVE-2019-9162,7.8,High,80,Open,2026-11-07,2026-11-21
-web-prod-47.lab,10.50.2.182,RHEL 9,PROD,Reporting Tool,Data Team,CVE-2019-9143,8.8,High,3306,Open,2026-11-03,2026-11-17
-web-uat-35.lab,10.50.2.178,Debian 12,UAT,Customer Portal,Web Team,CVE-2019-9182,8.8,High,5432,Open,2026-11-11,2026-11-25
-api-dev-31.lab,10.50.4.11,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2018-13900,7.8,High,22,In Progress,2026-10-08,2026-10-22
-web-dev-49.lab,10.50.9.90,Windows Server 2022,DEV,Inventory Service,Operations,CVE-2020-15649,5.5,Medium,3306,Open,2026-10-16,2026-11-15
-web-prod-07.lab,10.50.7.81,Debian 12,PROD,Customer Portal,Web Team,CVE-2019-9143,8.8,High,3306,Open,2026-11-05,2026-11-19
-db-uat-12.lab,10.50.2.64,Windows Server 2022,UAT,HR System,Corporate IT,CVE-2019-9162,7.8,High,80,In Progress,2026-11-23,2026-12-07
-db-dev-09.lab,10.50.3.146,RHEL 9,DEV,Customer Portal,Web Team,CVE-2018-13900,7.8,High,22,Verified,2026-11-21,2026-12-05
-db-uat-36.lab,10.50.8.231,Ubuntu 24.04,UAT,Inventory Service,Operations,CVE-2019-9199,8.8,High,22,Verified,2026-10-10,2026-10-24
-web-prod-41.lab,10.50.7.134,Debian 12,PROD,Payment API,Payments Team,CVE-2020-15064,4.3,Medium,80,Resolved,2026-11-17,2026-12-17
-api-dev-31.lab,10.50.4.11,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2020-6297,4.4,Medium,445,Open,2026-10-26,2026-11-25
-db-dev-04.lab,10.50.2.246,Debian 12,DEV,Reporting Tool,Data Team,CVE-2019-9032,7.5,High,22,Open,2026-09-29,2026-10-13
-api-prod-05.lab,10.50.6.157,RHEL 9,PROD,HR System,Corporate IT,CVE-2020-15829,5.3,Medium,80,Open,2026-10-23,2026-11-22
-web-prod-41.lab,10.50.7.134,Debian 12,PROD,Payment API,Payments Team,CVE-2023-44170,9.8,Critical,5432,Open,2026-11-14,2026-11-21
-api-dev-37.lab,10.50.1.113,Windows Server 2022,DEV,Customer Portal,Web Team,CVE-2019-9162,7.8,High,80,Verified,2026-11-18,2026-12-02
-db-dev-08.lab,10.50.6.100,RHEL 9,DEV,Payment API,Payments Team,CVE-2020-1968,3.7,Low,8080,Open,2026-10-06,2026-12-05
-api-prod-50.lab,10.50.4.77,Debian 12,PROD,HR System,Corporate IT,CVE-2020-15649,5.5,Medium,3306,Open,2026-10-30,2026-11-29
-db-dev-29.lab,10.50.6.122,Debian 12,DEV,Inventory Service,Operations,CVE-2019-9162,7.8,High,80,In Progress,2026-09-29,2026-10-13
-api-dev-28.lab,10.50.4.247,RHEL 9,DEV,Inventory Service,Operations,CVE-2019-9162,7.8,High,80,In Progress,2026-10-18,2026-11-01
-db-prod-40.lab,10.50.2.22,Ubuntu 24.04,PROD,Reporting Tool,Data Team,CVE-2019-1991,8.8,High,80,Open,2026-10-06,2026-10-20
-db-uat-43.lab,10.50.5.118,Debian 12,UAT,Inventory Service,Operations,CVE-2023-44019,9.8,Critical,80,Open,2026-11-13,2026-11-20
-db-uat-36.lab,10.50.8.231,Ubuntu 24.04,UAT,Inventory Service,Operations,CVE-2023-44022,9.8,Critical,443,Open,2026-11-13,2026-11-20
-db-dev-29.lab,10.50.6.122,Debian 12,DEV,Inventory Service,Operations,CVE-2020-6297,4.4,Medium,445,Open,2026-11-05,2026-12-05
-db-dev-45.lab,10.50.1.159,Debian 12,DEV,Customer Portal,Web Team,CVE-2020-17364,6.1,Medium,3306,In Progress,2026-11-19,2026-12-19
-web-prod-17.lab,10.50.7.162,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2020-15731,3.2,Low,22,Resolved,2026-10-12,2026-12-11
-api-prod-13.lab,10.50.7.236,Debian 12,PROD,Inventory Service,Operations,CVE-2020-0248,5.5,Medium,5432,In Progress,2026-11-16,2026-12-16
-db-prod-42.lab,10.50.3.107,Ubuntu 24.04,PROD,Customer Portal,Web Team,CVE-2018-20063,8.8,High,22,Open,2026-09-26,2026-10-10
-db-prod-10.lab,10.50.5.246,RHEL 9,PROD,Inventory Service,Operations,CVE-2023-44022,9.8,Critical,443,Open,2026-11-20,2026-11-27
-web-dev-19.lab,10.50.9.202,Windows Server 2022,DEV,Customer Portal,Web Team,CVE-2020-4533,6.1,Medium,5432,Open,2026-11-16,2026-12-16
-db-dev-20.lab,10.50.5.121,RHEL 9,DEV,Customer Portal,Web Team,CVE-2020-15829,5.3,Medium,80,In Progress,2026-11-06,2026-12-06
-api-dev-32.lab,10.50.4.27,Ubuntu 24.04,DEV,Customer Portal,Web Team,CVE-2020-4533,6.1,Medium,5432,In Progress,2026-11-18,2026-12-18
-api-dev-28.lab,10.50.4.247,RHEL 9,DEV,Inventory Service,Operations,CVE-2020-2234,6.5,Medium,80,Open,2026-10-16,2026-11-15
-web-dev-06.lab,10.50.4.207,Windows Server 2022,DEV,Customer Portal,Web Team,CVE-2018-5818,7.5,High,3306,Resolved,2026-10-11,2026-10-25
-db-prod-02.lab,10.50.2.107,Ubuntu 24.04,PROD,Customer Portal,Web Team,CVE-2018-13900,7.8,High,22,Open,2026-10-18,2026-11-01
-web-dev-49.lab,10.50.9.90,Windows Server 2022,DEV,Inventory Service,Operations,CVE-2019-9182,8.8,High,5432,In Progress,2026-10-24,2026-11-07
-db-dev-29.lab,10.50.6.122,Debian 12,DEV,Inventory Service,Operations,CVE-2018-13900,7.8,High,22,Verified,2026-11-12,2026-11-26
-db-prod-23.lab,10.50.9.209,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2020-16275,6.1,Medium,5432,Open,2026-11-02,2026-12-02
-web-prod-07.lab,10.50.7.81,Debian 12,PROD,Customer Portal,Web Team,CVE-2018-20146,7.8,High,5432,Open,2026-11-02,2026-11-16
-api-dev-32.lab,10.50.4.27,Ubuntu 24.04,DEV,Customer Portal,Web Team,CVE-2019-9199,8.8,High,22,Verified,2026-10-12,2026-10-26
-web-dev-49.lab,10.50.9.90,Windows Server 2022,DEV,Inventory Service,Operations,CVE-2020-1968,3.7,Low,8080,Open,2026-11-21,2027-01-20
-web-uat-21.lab,10.50.9.205,RHEL 9,UAT,HR System,Corporate IT,CVE-2019-9032,7.5,High,22,Open,2026-11-03,2026-11-17
-api-prod-50.lab,10.50.4.77,Debian 12,PROD,HR System,Corporate IT,CVE-2020-15829,5.3,Medium,80,In Progress,2026-09-29,2026-10-29
-api-prod-01.lab,10.50.6.81,RHEL 9,PROD,Inventory Service,Operations,CVE-2020-16142,3.5,Low,443,Open,2026-10-25,2026-12-24
-api-prod-13.lab,10.50.7.236,Debian 12,PROD,Inventory Service,Operations,CVE-2020-15649,5.5,Medium,3306,In Progress,2026-10-31,2026-11-30
-web-dev-49.lab,10.50.9.90,Windows Server 2022,DEV,Inventory Service,Operations,CVE-2023-44170,9.8,Critical,5432,Open,2026-11-10,2026-11-17
-db-dev-09.lab,10.50.3.146,RHEL 9,DEV,Customer Portal,Web Team,CVE-2019-9199,8.8,High,22,Resolved,2026-10-26,2026-11-09
-api-dev-32.lab,10.50.4.27,Ubuntu 24.04,DEV,Customer Portal,Web Team,CVE-2019-1659,7.4,High,80,Verified,2026-11-22,2026-12-06
-db-prod-39.lab,10.50.5.128,RHEL 9,PROD,Payment API,Payments Team,CVE-2019-9029,7.5,High,445,Open,2026-10-09,2026-10-23
-db-uat-36.lab,10.50.8.231,Ubuntu 24.04,UAT,Inventory Service,Operations,CVE-2023-42462,7.7,High,5432,Open,2026-10-19,2026-11-02
-api-dev-15.lab,10.50.7.102,RHEL 9,DEV,Inventory Service,Operations,CVE-2019-1659,7.4,High,80,Verified,2026-10-25,2026-11-08
-web-uat-33.lab,10.50.4.81,Debian 12,UAT,Reporting Tool,Data Team,CVE-2018-13900,7.8,High,22,Resolved,2026-10-28,2026-11-11
-api-dev-31.lab,10.50.4.11,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2019-9029,7.5,High,445,In Progress,2026-10-25,2026-11-08
-web-uat-25.lab,10.50.4.234,Ubuntu 24.04,UAT,Customer Portal,Web Team,CVE-2019-9143,8.8,High,3306,In Progress,2026-09-26,2026-10-10
-api-prod-05.lab,10.50.6.157,RHEL 9,PROD,HR System,Corporate IT,CVE-2018-13900,7.8,High,22,Resolved,2026-10-05,2026-10-19
-api-prod-27.lab,10.50.9.52,Windows Server 2022,PROD,Inventory Service,Operations,CVE-2020-16266,5.4,Medium,3306,Resolved,2026-09-25,2026-10-25
-db-uat-18.lab,10.50.8.145,Windows Server 2022,UAT,Reporting Tool,Data Team,CVE-2023-42462,7.7,High,5432,In Progress,2026-11-05,2026-11-19
-web-prod-38.lab,10.50.4.147,Debian 12,PROD,Payment API,Payments Team,CVE-2020-15731,3.2,Low,22,Open,2026-10-12,2026-12-11
-db-prod-10.lab,10.50.5.246,RHEL 9,PROD,Inventory Service,Operations,CVE-2020-4533,6.1,Medium,5432,Open,2026-10-20,2026-11-19
-web-dev-22.lab,10.50.9.165,RHEL 9,DEV,HR System,Corporate IT,CVE-2020-1968,3.7,Low,8080,In Progress,2026-10-06,2026-12-05
-web-prod-30.lab,10.50.2.96,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2020-2234,6.5,Medium,80,Open,2026-09-29,2026-10-29
-db-dev-45.lab,10.50.1.159,Debian 12,DEV,Customer Portal,Web Team,CVE-2019-9029,7.5,High,445,Open,2026-10-18,2026-11-01
-api-prod-50.lab,10.50.4.77,Debian 12,PROD,HR System,Corporate IT,CVE-2020-16275,6.1,Medium,5432,Open,2026-11-21,2026-12-21
-api-dev-31.lab,10.50.4.11,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2020-17480,6.1,Medium,3306,Verified,2026-10-30,2026-11-29
-api-dev-32.lab,10.50.4.27,Ubuntu 24.04,DEV,Customer Portal,Web Team,CVE-2023-43893,9.8,Critical,22,In Progress,2026-11-15,2026-11-22
-web-prod-38.lab,10.50.4.147,Debian 12,PROD,Payment API,Payments Team,CVE-2020-16266,5.4,Medium,3306,Open,2026-09-29,2026-10-29
-db-dev-29.lab,10.50.6.122,Debian 12,DEV,Inventory Service,Operations,CVE-2019-1991,8.8,High,80,Verified,2026-10-21,2026-11-04
-api-prod-01.lab,10.50.6.81,RHEL 9,PROD,Inventory Service,Operations,CVE-2018-20063,8.8,High,22,Resolved,2026-10-28,2026-11-11
-api-dev-31.lab,10.50.4.11,Ubuntu 24.04,DEV,Payment API,Payments Team,CVE-2019-9032,7.5,High,22,In Progress,2026-11-02,2026-11-16
-api-prod-26.lab,10.50.2.204,RHEL 9,PROD,Inventory Service,Operations,CVE-2023-44019,9.8,Critical,80,Open,2026-09-30,2026-10-07
-web-prod-44.lab,10.50.4.24,Ubuntu 24.04,PROD,HR System,Corporate IT,CVE-2020-16142,3.5,Low,443,Verified,2026-10-30,2026-12-29
-web-uat-35.lab,10.50.2.178,Debian 12,UAT,Customer Portal,Web Team,CVE-2023-43893,9.8,Critical,22,Open,2026-10-15,2026-10-22
-web-prod-41.lab,10.50.7.134,Debian 12,PROD,Payment API,Payments Team,CVE-2019-9199,8.8,High,22,In Progress,2026-11-09,2026-11-23
-api-dev-28.lab,10.50.4.247,RHEL 9,DEV,Inventory Service,Operations,CVE-2019-1991,8.8,High,80,In Progress,2026-10-06,2026-10-20
-web-prod-07.lab,10.50.7.81,Debian 12,PROD,Customer Portal,Web Team,CVE-2020-4533,6.1,Medium,5432,In Progress,2026-11-13,2026-12-13
-db-prod-02.lab,10.50.2.107,Ubuntu 24.04,PROD,Customer Portal,Web Team,CVE-2023-43893,9.8,Critical,22,Resolved,2026-11-03,2026-11-10
-web-dev-19.lab,10.50.9.202,Windows Server 2022,DEV,Customer Portal,Web Team,CVE-2020-2231,5.4,Medium,3306,Open,2026-10-31,2026-11-30
-api-prod-16.lab,10.50.2.203,Ubuntu 24.04,PROD,Inventory Service,Operations,CVE-2020-15649,5.5,Medium,3306,In Progress,2026-10-28,2026-11-27
-db-uat-12.lab,10.50.2.64,Windows Server 2022,UAT,HR System,Corporate IT,CVE-2018-20146,7.8,High,5432,Open,2026-11-12,2026-11-26
-web-uat-25.lab,10.50.4.234,Ubuntu 24.04,UAT,Customer Portal,Web Team,CVE-2019-9029,7.5,High,445,Verified,2026-10-23,2026-11-06
-db-prod-10.lab,10.50.5.246,RHEL 9,PROD,Inventory Service,Operations,CVE-2018-5818,7.5,High,3306,In Progress,2026-10-25,2026-11-08
-web-prod-30.lab,10.50.2.96,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2019-9032,7.5,High,22,Open,2026-10-12,2026-10-26
-web-prod-30.lab,10.50.2.96,Ubuntu 24.04,PROD,Payment API,Payments Team,CVE-2019-9199,8.8,High,22,In Progress,2026-10-11,2026-10-25
-api-prod-05.lab,10.50.6.157,RHEL 9,PROD,HR System,Corporate IT,CVE-2020-4533,6.1,Medium,5432,Verified,2026-11-01,2026-12-01
-db-dev-09.lab,10.50.999.1,RHEL 9,DEV,Customer Portal,Web Team,CVE-2019-9162,7.8,High,80,Open,2026-10-25,2026-11-08
-web-dev-49.lab,10.50.9.90,Windows Server 2022,DEV,Inventory Service,Operations,CVE-9999-00000,9.8,Critical,443,Open,2026-11-23,2026-11-30
-api-dev-37.lab,10.50.1.113,Windows Server 2022,DEV,Customer Portal,Web Team,NOT-A-CVE,8.8,High,80,In Progress,2026-11-19,2026-12-03
-web-uat-33.lab,10.50.4.81,Debian 12,UAT,Reporting Tool,Data Team,CVE-2019-9032,7.5,High,22,Verified,2026-11-15,2026-11-29
+hostname,ip,os,environment,application,owner,software,cve_id,cvss,severity,port,status,detected_date,due_date
+api-uat-15.lab,10.50.6.226,Debian 12,UAT,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2025-26465,6.8,Medium,22,In Progress,2026-11-09,2026-12-09
+web-uat-49.lab,10.50.4.111,RHEL 9,UAT,Payment API,Payments Team,OpenSSL 1.0.2k,CVE-2020-1971,5.9,Medium,443,Resolved,2026-10-15,2026-11-14
+db-prod-08.lab,10.50.5.143,Windows Server 2012 R2,PROD,Customer Portal,Web Team,Windows Print Spooler,CVE-2020-1048,7.8,High,445,Open,2026-10-14,2026-10-28
+api-uat-26.lab,10.50.9.81,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows Print Spooler,CVE-2020-1048,7.8,High,445,Open,2026-11-13,2026-11-27
+api-prod-29.lab,10.50.1.198,Ubuntu 24.04,PROD,Reporting Tool,Data Team,Spring Framework 5.3.17,CVE-2023-20863,6.5,Medium,8080,In Progress,2026-10-06,2026-11-05
+web-uat-03.lab,10.50.4.213,Ubuntu 24.04,UAT,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2017-3735,5.3,Medium,443,In Progress,2026-11-09,2026-12-09
+db-dev-44.lab,10.50.6.172,RHEL 9,DEV,HR System,Corporate IT,OpenSSH 8.7p1,CVE-2021-41617,7.0,High,22,In Progress,2026-11-14,2026-11-28
+api-uat-20.lab,10.50.2.87,Debian 12,UAT,Inventory Service,Operations,OpenSSH 9.2p1,CVE-2024-6387,8.1,High,22,Open,2026-10-12,2026-10-26
+web-dev-04.lab,10.50.9.243,Ubuntu 24.04,DEV,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2017-3735,5.3,Medium,443,Open,2026-09-29,2026-10-29
+api-uat-21.lab,10.50.2.224,RHEL 9,UAT,Reporting Tool,Data Team,OpenSSH 8.7p1,CVE-2021-41617,7.0,High,22,In Progress,2026-11-11,2026-11-25
+api-dev-13.lab,10.50.7.56,Debian 12,DEV,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2023-51385,6.5,Medium,22,In Progress,2026-11-15,2026-12-15
+web-dev-28.lab,10.50.5.143,Ubuntu 24.04,DEV,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2019-1559,5.9,Medium,443,Resolved,2026-11-07,2026-12-07
+web-uat-16.lab,10.50.6.123,Ubuntu 24.04,UAT,Inventory Service,Operations,Apache HTTP Server 2.4.49,CVE-2021-41773,9.8,Critical,80,Resolved,2026-10-09,2026-10-16
+web-uat-07.lab,10.50.2.82,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows SMBv1,CVE-2017-0143,8.8,High,445,Open,2026-11-02,2026-11-16
+web-prod-40.lab,10.50.1.146,Debian 12,PROD,Inventory Service,Operations,OpenSSH 9.2p1,CVE-2024-6387,8.1,High,22,Resolved,2026-11-15,2026-11-29
+api-dev-38.lab,10.50.1.44,Debian 12,DEV,HR System,Corporate IT,OpenSSH 9.2p1,CVE-2023-51384,5.5,Medium,22,Open,2026-10-11,2026-11-10
+api-prod-05.lab,10.50.9.29,Debian 12,PROD,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2023-38408,9.8,Critical,22,In Progress,2026-10-31,2026-11-07
+api-prod-31.lab,10.50.4.211,Windows Server 2012 R2,PROD,Payment API,Payments Team,Windows SMBv1,CVE-2017-0143,8.8,High,445,Resolved,2026-10-27,2026-11-10
+web-dev-04.lab,10.50.9.243,Ubuntu 24.04,DEV,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2019-1559,5.9,Medium,443,In Progress,2026-10-06,2026-11-05
+db-dev-01.lab,10.50.5.22,RHEL 9,DEV,Customer Portal,Web Team,OpenSSH 8.7p1,CVE-2023-48795,5.9,Medium,22,Open,2026-10-05,2026-11-04
+web-uat-22.lab,10.50.9.112,Debian 12,UAT,HR System,Corporate IT,OpenSSH 9.2p1,CVE-2023-51384,5.5,Medium,22,Resolved,2026-11-13,2026-12-13
+api-dev-39.lab,10.50.5.79,Windows Server 2012 R2,DEV,Customer Portal,Web Team,Windows SMBv1,CVE-2017-0143,8.8,High,445,Resolved,2026-10-26,2026-11-09
+db-dev-44.lab,10.50.6.172,RHEL 9,DEV,HR System,Corporate IT,OpenSSH 8.7p1,CVE-2023-48795,5.9,Medium,22,In Progress,2026-10-08,2026-11-07
+api-uat-21.lab,10.50.2.224,RHEL 9,UAT,Reporting Tool,Data Team,Spring Framework 5.3.17,CVE-2023-20861,6.5,Medium,8080,Resolved,2026-11-21,2026-12-21
+db-prod-08.lab,10.50.5.143,Windows Server 2012 R2,PROD,Customer Portal,Web Team,Windows SMBv1,CVE-2017-0146,8.8,High,445,Resolved,2026-10-05,2026-10-19
+web-prod-19.lab,10.50.7.150,Windows Server 2012 R2,PROD,Reporting Tool,Data Team,Windows SMBv1,CVE-2017-0148,8.1,High,445,Resolved,2026-10-24,2026-11-07
+web-uat-16.lab,10.50.6.123,Ubuntu 24.04,UAT,Inventory Service,Operations,OpenSSL 1.0.2k,CVE-2023-0286,7.4,High,443,In Progress,2026-09-28,2026-10-12
+web-uat-42.lab,10.50.9.125,Ubuntu 24.04,UAT,Customer Portal,Web Team,sudo 1.9.5p1,CVE-2023-28487,5.3,Medium,0,Verified,2026-11-02,2026-12-02
+db-dev-50.lab,10.50.8.201,Windows Server 2012 R2,DEV,Payment API,Payments Team,Windows Print Spooler,CVE-2020-1048,7.8,High,445,Open,2026-11-23,2026-12-07
+web-uat-22.lab,10.50.9.112,Debian 12,UAT,HR System,Corporate IT,OpenSSH 9.2p1,CVE-2023-38408,9.8,Critical,22,Open,2026-11-01,2026-11-08
+web-prod-40.lab,10.50.1.146,Debian 12,PROD,Inventory Service,Operations,OpenSSL 1.0.2k,CVE-2018-0739,6.5,Medium,443,Resolved,2026-10-23,2026-11-22
+api-uat-26.lab,10.50.9.81,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows Print Spooler,CVE-2021-36958,7.8,High,445,In Progress,2026-11-05,2026-11-19
+web-uat-42.lab,10.50.9.125,Ubuntu 24.04,UAT,Customer Portal,Web Team,OpenSSL 1.0.2k,CVE-2020-1968,3.7,Low,443,Open,2026-11-13,2027-01-12
+web-uat-03.lab,10.50.4.213,Ubuntu 24.04,UAT,HR System,Corporate IT,OpenSSH 9.6p1,CVE-2025-26465,6.8,Medium,22,Open,2026-10-21,2026-11-20
+web-uat-27.lab,10.50.1.218,Debian 12,UAT,Inventory Service,Operations,OpenSSL 1.0.2k,CVE-2018-0739,6.5,Medium,443,Open,2026-11-18,2026-12-18
+api-dev-13.lab,10.50.7.56,Debian 12,DEV,Payment API,Payments Team,Spring Framework 5.3.17,CVE-2022-22965,9.8,Critical,8080,Open,2026-10-15,2026-10-22
+api-prod-05.lab,10.50.9.29,Debian 12,PROD,Payment API,Payments Team,Spring Framework 5.3.17,CVE-2022-22968,5.3,Medium,8080,Verified,2026-10-29,2026-11-28
+api-prod-48.lab,10.50.5.39,Debian 12,PROD,Customer Portal,Web Team,OpenSSH 9.2p1,CVE-2023-38408,9.8,Critical,22,Open,2026-10-17,2026-10-24
+web-dev-47.lab,10.50.8.183,Debian 12,DEV,Reporting Tool,Data Team,OpenSSH 9.2p1,CVE-2023-51385,6.5,Medium,22,Resolved,2026-11-06,2026-12-06
+api-prod-05.lab,10.50.9.29,Debian 12,PROD,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2023-48795,5.9,Medium,22,Open,2026-10-11,2026-11-10
+db-dev-50.lab,10.50.8.201,Windows Server 2012 R2,DEV,Payment API,Payments Team,Windows Remote Desktop Services,CVE-2019-1182,9.8,Critical,3389,Open,2026-11-13,2026-11-20
+api-prod-14.lab,10.50.4.84,Windows Server 2012 R2,PROD,HR System,Corporate IT,Windows SMBv1,CVE-2017-0143,8.8,High,445,In Progress,2026-10-12,2026-10-26
+db-dev-24.lab,10.50.9.45,Debian 12,DEV,Reporting Tool,Data Team,PostgreSQL 15.2,CVE-2023-39417,7.5,High,5432,Open,2026-11-18,2026-12-02
+api-prod-14.lab,10.50.4.84,Windows Server 2012 R2,PROD,HR System,Corporate IT,Windows SMBv1,CVE-2017-0144,8.8,High,445,Open,2026-10-25,2026-11-08
+web-prod-34.lab,10.50.5.16,Windows Server 2012 R2,PROD,Payment API,Payments Team,Windows Remote Desktop Services,CVE-2019-1182,9.8,Critical,3389,Open,2026-11-04,2026-11-11
+web-dev-18.lab,10.50.5.193,RHEL 9,DEV,Customer Portal,Web Team,Apache HTTP Server 2.4.49,CVE-2021-41773,9.8,Critical,80,Open,2026-10-28,2026-11-04
+web-uat-42.lab,10.50.9.125,Ubuntu 24.04,UAT,Customer Portal,Web Team,Apache HTTP Server 2.4.50,CVE-2021-44224,8.2,High,80,In Progress,2026-10-22,2026-11-05
+api-uat-21.lab,10.50.2.224,RHEL 9,UAT,Reporting Tool,Data Team,Spring Framework 5.3.17,CVE-2022-22971,6.5,Medium,8080,Verified,2026-10-26,2026-11-25
+web-uat-03.lab,10.50.4.213,Ubuntu 24.04,UAT,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2019-1559,5.9,Medium,443,Open,2026-10-12,2026-11-11
+db-prod-43.lab,10.50.5.218,Windows Server 2012 R2,PROD,Inventory Service,Operations,Windows SMBv1,CVE-2017-0148,8.1,High,445,Open,2026-10-06,2026-10-20
+web-prod-32.lab,10.50.6.180,RHEL 9,PROD,Payment API,Payments Team,OpenSSH 8.7p1,CVE-2024-6387,8.1,High,22,Resolved,2026-10-16,2026-10-30
+web-dev-06.lab,10.50.9.40,Windows Server 2012 R2,DEV,Reporting Tool,Data Team,Windows SMBv1,CVE-2017-0146,8.8,High,445,In Progress,2026-10-11,2026-10-25
+web-prod-32.lab,10.50.6.180,RHEL 9,PROD,Payment API,Payments Team,sudo 1.9.5p1,CVE-2023-22809,7.8,High,0,Open,2026-10-30,2026-11-13
+api-dev-12.lab,10.50.3.57,Windows Server 2012 R2,DEV,Customer Portal,Web Team,Windows Print Spooler,CVE-2021-36958,7.8,High,445,Open,2026-10-09,2026-10-23
+api-dev-38.lab,10.50.1.44,Debian 12,DEV,HR System,Corporate IT,OpenSSH 9.2p1,CVE-2024-6387,8.1,High,22,Resolved,2026-11-15,2026-11-29
+web-uat-03.lab,10.50.4.213,Ubuntu 24.04,UAT,HR System,Corporate IT,Apache HTTP Server 2.4.49,CVE-2021-42013,9.8,Critical,80,Open,2026-11-14,2026-11-21
+api-prod-29.lab,10.50.1.198,Ubuntu 24.04,PROD,Reporting Tool,Data Team,Spring Framework 5.3.17,CVE-2022-22971,6.5,Medium,8080,In Progress,2026-11-13,2026-12-13
+db-dev-50.lab,10.50.8.201,Windows Server 2012 R2,DEV,Payment API,Payments Team,Windows SMBv1,CVE-2017-0143,8.8,High,445,Open,2026-11-16,2026-11-30
+web-uat-27.lab,10.50.1.218,Debian 12,UAT,Inventory Service,Operations,OpenSSL 1.0.2k,CVE-2017-3735,5.3,Medium,443,Open,2026-11-05,2026-12-05
+api-dev-35.lab,10.50.6.76,Ubuntu 24.04,DEV,Inventory Service,Operations,OpenSSH 9.6p1,CVE-2024-6387,8.1,High,22,Open,2026-11-10,2026-11-24
+web-prod-33.lab,10.50.8.162,Windows Server 2012 R2,PROD,Payment API,Payments Team,Windows Print Spooler,CVE-2021-36958,7.8,High,445,Open,2026-10-06,2026-10-20
+api-dev-13.lab,10.50.7.56,Debian 12,DEV,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2023-38408,9.8,Critical,22,Open,2026-10-09,2026-10-16
+web-uat-16.lab,10.50.6.123,Ubuntu 24.04,UAT,Inventory Service,Operations,OpenSSL 1.0.2k,CVE-2018-0739,6.5,Medium,443,Verified,2026-10-05,2026-11-04
+api-prod-48.lab,10.50.5.39,Debian 12,PROD,Customer Portal,Web Team,OpenSSH 9.2p1,CVE-2023-51384,5.5,Medium,22,Open,2026-10-28,2026-11-27
+api-dev-39.lab,10.50.5.79,Windows Server 2012 R2,DEV,Customer Portal,Web Team,Windows Print Spooler,CVE-2021-34527,8.8,High,445,Open,2026-10-30,2026-11-13
+api-dev-37.lab,10.50.1.103,Windows Server 2012 R2,DEV,HR System,Corporate IT,Windows SMBv1,CVE-2017-0146,8.8,High,445,Resolved,2026-10-20,2026-11-03
+api-prod-29.lab,10.50.1.198,Ubuntu 24.04,PROD,Reporting Tool,Data Team,Spring Framework 5.3.17,CVE-2022-22970,5.3,Medium,8080,Open,2026-11-07,2026-12-07
+db-prod-08.lab,10.50.5.143,Windows Server 2012 R2,PROD,Customer Portal,Web Team,Windows Remote Desktop Services,CVE-2019-1182,9.8,Critical,3389,Open,2026-09-28,2026-10-05
+db-uat-10.lab,10.50.5.212,Debian 12,UAT,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-39417,7.5,High,5432,In Progress,2026-11-06,2026-11-20
+api-prod-14.lab,10.50.4.84,Windows Server 2012 R2,PROD,HR System,Corporate IT,Windows SMBv1,CVE-2017-0148,8.1,High,445,Open,2026-10-28,2026-11-11
+api-prod-02.lab,10.50.3.197,Windows Server 2012 R2,PROD,HR System,Corporate IT,Windows Remote Desktop Services,CVE-2019-1181,9.8,Critical,3389,Open,2026-09-26,2026-10-03
+web-dev-30.lab,10.50.8.55,Windows Server 2012 R2,DEV,Inventory Service,Operations,Windows Remote Desktop Services,CVE-2019-1182,9.8,Critical,3389,Open,2026-11-05,2026-11-12
+web-uat-03.lab,10.50.4.213,Ubuntu 24.04,UAT,HR System,Corporate IT,OpenSSH 9.6p1,CVE-2025-26466,5.9,Medium,22,Open,2026-10-18,2026-11-17
+api-uat-25.lab,10.50.5.82,Windows Server 2012 R2,UAT,HR System,Corporate IT,Windows Print Spooler,CVE-2021-1675,7.8,High,445,Open,2026-10-09,2026-10-23
+web-uat-07.lab,10.50.2.82,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows SMBv1,CVE-2017-0144,8.8,High,445,Open,2026-11-02,2026-11-16
+api-prod-14.lab,10.50.4.84,Windows Server 2012 R2,PROD,HR System,Corporate IT,Windows Print Spooler,CVE-2020-1048,7.8,High,445,In Progress,2026-11-06,2026-11-20
+web-uat-22.lab,10.50.9.112,Debian 12,UAT,HR System,Corporate IT,Apache HTTP Server 2.4.49,CVE-2021-41773,9.8,Critical,80,Open,2026-10-22,2026-10-29
+web-uat-42.lab,10.50.9.125,Ubuntu 24.04,UAT,Customer Portal,Web Team,sudo 1.9.5p1,CVE-2021-3156,7.8,High,0,In Progress,2026-10-30,2026-11-13
+db-dev-36.lab,10.50.1.129,Ubuntu 24.04,DEV,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-2455,5.4,Medium,5432,Verified,2026-10-27,2026-11-26
+db-uat-10.lab,10.50.5.212,Debian 12,UAT,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-5869,8.8,High,5432,Open,2026-11-14,2026-11-28
+api-uat-25.lab,10.50.5.82,Windows Server 2012 R2,UAT,HR System,Corporate IT,Windows SMBv1,CVE-2017-0144,8.8,High,445,Resolved,2026-09-26,2026-10-10
+web-dev-06.lab,10.50.9.40,Windows Server 2012 R2,DEV,Reporting Tool,Data Team,Windows Print Spooler,CVE-2021-36958,7.8,High,445,Open,2026-10-22,2026-11-05
+api-uat-25.lab,10.50.5.82,Windows Server 2012 R2,UAT,HR System,Corporate IT,Windows Remote Desktop Services,CVE-2019-1182,9.8,Critical,3389,Open,2026-10-02,2026-10-09
+api-uat-41.lab,10.50.3.45,RHEL 9,UAT,Reporting Tool,Data Team,OpenSSH 8.7p1,CVE-2023-51385,6.5,Medium,22,Verified,2026-11-13,2026-12-13
+web-prod-40.lab,10.50.1.146,Debian 12,PROD,Inventory Service,Operations,OpenSSH 9.2p1,CVE-2023-48795,5.9,Medium,22,In Progress,2026-11-12,2026-12-12
+db-dev-23.lab,10.50.3.101,Windows Server 2012 R2,DEV,Payment API,Payments Team,Windows SMBv1,CVE-2017-0145,8.8,High,445,In Progress,2026-11-02,2026-11-16
+web-dev-06.lab,10.50.9.40,Windows Server 2012 R2,DEV,Reporting Tool,Data Team,Windows SMBv1,CVE-2017-0145,8.8,High,445,Open,2026-10-01,2026-10-15
+db-uat-10.lab,10.50.5.212,Debian 12,UAT,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-2454,7.2,High,5432,Open,2026-10-21,2026-11-04
+web-prod-40.lab,10.50.1.146,Debian 12,PROD,Inventory Service,Operations,nginx 1.20.0,CVE-2022-41741,7.0,High,80,Open,2026-11-17,2026-12-01
+web-uat-16.lab,10.50.6.123,Ubuntu 24.04,UAT,Inventory Service,Operations,OpenSSL 1.0.2k,CVE-2022-0778,7.5,High,443,In Progress,2026-10-18,2026-11-01
+web-dev-47.lab,10.50.8.183,Debian 12,DEV,Reporting Tool,Data Team,OpenSSH 9.2p1,CVE-2025-26465,6.8,Medium,22,Open,2026-11-17,2026-12-17
+api-uat-20.lab,10.50.2.87,Debian 12,UAT,Inventory Service,Operations,Jenkins 2.440,CVE-2024-43044,8.8,High,8080,Resolved,2026-10-15,2026-10-29
+api-dev-13.lab,10.50.7.56,Debian 12,DEV,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2023-51384,5.5,Medium,22,Open,2026-10-24,2026-11-23
+api-dev-37.lab,10.50.1.103,Windows Server 2012 R2,DEV,HR System,Corporate IT,Windows SMBv1,CVE-2017-0144,8.8,High,445,Resolved,2026-11-01,2026-11-15
+db-dev-01.lab,10.50.5.22,RHEL 9,DEV,Customer Portal,Web Team,PostgreSQL 15.2,CVE-2024-0985,8.0,High,5432,Open,2026-10-26,2026-11-09
+db-dev-44.lab,10.50.6.172,RHEL 9,DEV,HR System,Corporate IT,PostgreSQL 16.0,CVE-2023-5869,8.8,High,5432,Open,2026-11-22,2026-12-06
+api-uat-15.lab,10.50.6.226,Debian 12,UAT,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2023-38408,9.8,Critical,22,Verified,2026-10-26,2026-11-02
+web-dev-18.lab,10.50.5.193,RHEL 9,DEV,Customer Portal,Web Team,OpenSSH 8.7p1,CVE-2021-41617,7.0,High,22,Open,2026-11-05,2026-11-19
+api-uat-26.lab,10.50.9.81,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows SMBv1,CVE-2017-0144,8.8,High,445,In Progress,2026-10-06,2026-10-20
+web-prod-40.lab,10.50.1.146,Debian 12,PROD,Inventory Service,Operations,OpenSSL 1.0.2k,CVE-2023-0286,7.4,High,443,In Progress,2026-10-05,2026-10-19
+db-dev-01.lab,10.50.5.22,RHEL 9,DEV,Customer Portal,Web Team,OpenSSH 8.7p1,CVE-2023-38408,9.8,Critical,22,Verified,2026-11-09,2026-11-16
+api-uat-26.lab,10.50.9.81,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows SMBv1,CVE-2017-0145,8.8,High,445,Verified,2026-10-24,2026-11-07
+db-dev-44.lab,10.50.6.172,RHEL 9,DEV,HR System,Corporate IT,OpenSSH 8.7p1,CVE-2023-38408,9.8,Critical,22,In Progress,2026-10-10,2026-10-17
+api-dev-13.lab,10.50.7.56,Debian 12,DEV,Payment API,Payments Team,sudo 1.9.5p1,CVE-2023-22809,7.8,High,0,Open,2026-09-27,2026-10-11
+api-uat-26.lab,10.50.9.81,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows SMBv1,CVE-2017-0148,8.1,High,445,Open,2026-11-23,2026-12-07
+db-dev-50.lab,10.50.8.201,Windows Server 2012 R2,DEV,Payment API,Payments Team,Windows Print Spooler,CVE-2021-1675,7.8,High,445,Resolved,2026-10-28,2026-11-11
+web-dev-06.lab,10.50.9.40,Windows Server 2012 R2,DEV,Reporting Tool,Data Team,Windows Print Spooler,CVE-2021-34527,8.8,High,445,Resolved,2026-09-29,2026-10-13
+web-uat-42.lab,10.50.9.125,Ubuntu 24.04,UAT,Customer Portal,Web Team,Apache HTTP Server 2.4.50,CVE-2022-22720,9.8,Critical,80,Verified,2026-11-02,2026-11-09
+web-uat-49.lab,10.50.4.111,RHEL 9,UAT,Payment API,Payments Team,OpenSSL 1.0.2k,CVE-2020-1968,3.7,Low,443,In Progress,2026-09-26,2026-11-25
+db-uat-10.lab,10.50.5.212,Debian 12,UAT,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-5868,4.3,Medium,5432,Open,2026-10-08,2026-11-07
+api-uat-26.lab,10.50.9.81,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows SMBv1,CVE-2017-0143,8.8,High,445,Resolved,2026-11-22,2026-12-06
+api-dev-35.lab,10.50.6.76,Ubuntu 24.04,DEV,Inventory Service,Operations,Jenkins 2.440,CVE-2024-43044,8.8,High,8080,Open,2026-11-23,2026-12-07
+api-dev-13.lab,10.50.7.56,Debian 12,DEV,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2024-6387,8.1,High,22,Verified,2026-09-29,2026-10-13
+api-prod-31.lab,10.50.4.211,Windows Server 2012 R2,PROD,Payment API,Payments Team,Windows Print Spooler,CVE-2021-34527,8.8,High,445,Open,2026-10-29,2026-11-12
+web-uat-27.lab,10.50.1.218,Debian 12,UAT,Inventory Service,Operations,OpenSSL 1.0.2k,CVE-2023-0286,7.4,High,443,Open,2026-11-20,2026-12-04
+api-dev-37.lab,10.50.1.103,Windows Server 2012 R2,DEV,HR System,Corporate IT,Windows Remote Desktop Services,CVE-2019-1182,9.8,Critical,3389,Open,2026-09-26,2026-10-03
+db-dev-36.lab,10.50.1.129,Ubuntu 24.04,DEV,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-5869,8.8,High,5432,Open,2026-11-14,2026-11-28
+web-prod-34.lab,10.50.5.16,Windows Server 2012 R2,PROD,Payment API,Payments Team,Windows SMBv1,CVE-2017-0145,8.8,High,445,In Progress,2026-11-24,2026-12-08
+db-dev-01.lab,10.50.5.22,RHEL 9,DEV,Customer Portal,Web Team,PostgreSQL 15.2,CVE-2023-2455,5.4,Medium,5432,Open,2026-11-22,2026-12-22
+web-uat-49.lab,10.50.4.111,RHEL 9,UAT,Payment API,Payments Team,OpenSSL 1.0.2k,CVE-2018-0739,6.5,Medium,443,Open,2026-10-30,2026-11-29
+db-uat-17.lab,10.50.2.219,Debian 12,UAT,Customer Portal,Web Team,PostgreSQL 15.2,CVE-2023-5869,8.8,High,5432,Open,2026-11-18,2026-12-02
+db-dev-01.lab,10.50.5.22,RHEL 9,DEV,Customer Portal,Web Team,PostgreSQL 15.2,CVE-2023-2454,7.2,High,5432,Open,2026-09-28,2026-10-12
+db-dev-24.lab,10.50.9.45,Debian 12,DEV,Reporting Tool,Data Team,PostgreSQL 15.2,CVE-2023-2454,7.2,High,5432,In Progress,2026-10-14,2026-10-28
+api-uat-15.lab,10.50.6.226,Debian 12,UAT,Payment API,Payments Team,Apache Tomcat 9.0.30,CVE-2020-1938,9.8,Critical,8009,Open,2026-10-15,2026-10-22
+web-uat-42.lab,10.50.9.125,Ubuntu 24.04,UAT,Customer Portal,Web Team,OpenSSH 9.6p1,CVE-2025-26466,5.9,Medium,22,Open,2026-11-20,2026-12-20
+web-dev-28.lab,10.50.5.143,Ubuntu 24.04,DEV,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2023-0286,7.4,High,443,Resolved,2026-10-27,2026-11-10
+api-prod-31.lab,10.50.4.211,Windows Server 2012 R2,PROD,Payment API,Payments Team,Windows Print Spooler,CVE-2021-1675,7.8,High,445,Resolved,2026-10-05,2026-10-19
+web-dev-47.lab,10.50.8.183,Debian 12,DEV,Reporting Tool,Data Team,OpenSSH 9.2p1,CVE-2023-51384,5.5,Medium,22,Open,2026-11-14,2026-12-14
+db-dev-45.lab,10.50.1.79,Windows Server 2012 R2,DEV,HR System,Corporate IT,Windows SMBv1,CVE-2017-0145,8.8,High,445,In Progress,2026-10-23,2026-11-06
+web-prod-19.lab,10.50.7.150,Windows Server 2012 R2,PROD,Reporting Tool,Data Team,Windows Remote Desktop Services,CVE-2019-1181,9.8,Critical,3389,Open,2026-10-18,2026-10-25
+api-dev-37.lab,10.50.1.103,Windows Server 2012 R2,DEV,HR System,Corporate IT,Windows Print Spooler,CVE-2021-1675,7.8,High,445,Open,2026-10-05,2026-10-19
+api-uat-41.lab,10.50.3.45,RHEL 9,UAT,Reporting Tool,Data Team,OpenSSH 8.7p1,CVE-2021-41617,7.0,High,22,Open,2026-11-06,2026-11-20
+web-uat-22.lab,10.50.9.112,Debian 12,UAT,HR System,Corporate IT,Apache HTTP Server 2.4.49,CVE-2022-31813,9.8,Critical,80,In Progress,2026-11-23,2026-11-30
+web-uat-07.lab,10.50.2.82,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows Print Spooler,CVE-2021-36958,7.8,High,445,Verified,2026-10-09,2026-10-23
+web-uat-03.lab,10.50.4.213,Ubuntu 24.04,UAT,HR System,Corporate IT,Apache HTTP Server 2.4.49,CVE-2021-44790,9.8,Critical,80,Open,2026-10-31,2026-11-07
+api-prod-14.lab,10.50.4.84,Windows Server 2012 R2,PROD,HR System,Corporate IT,Windows SMBv1,CVE-2017-0146,8.8,High,445,Open,2026-10-15,2026-10-29
+db-dev-23.lab,10.50.3.101,Windows Server 2012 R2,DEV,Payment API,Payments Team,Windows SMBv1,CVE-2017-0146,8.8,High,445,Open,2026-10-29,2026-11-12
+db-prod-11.lab,10.50.6.195,Ubuntu 24.04,PROD,Reporting Tool,Data Team,OpenSSH 9.6p1,CVE-2025-26466,5.9,Medium,22,Open,2026-11-11,2026-12-11
+api-uat-15.lab,10.50.6.226,Debian 12,UAT,Payment API,Payments Team,Apache Tomcat 9.0.30,CVE-2020-11996,7.5,High,8080,Open,2026-10-19,2026-11-02
+db-dev-45.lab,10.50.1.79,Windows Server 2012 R2,DEV,HR System,Corporate IT,Windows Remote Desktop Services,CVE-2019-1181,9.8,Critical,3389,Open,2026-11-13,2026-11-20
+db-uat-10.lab,10.50.5.212,Debian 12,UAT,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-5870,2.2,Low,5432,In Progress,2026-10-04,2026-12-03
+db-dev-45.lab,10.50.1.79,Windows Server 2012 R2,DEV,HR System,Corporate IT,Windows SMBv1,CVE-2017-0144,8.8,High,445,Open,2026-11-23,2026-12-07
+web-uat-07.lab,10.50.2.82,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows Print Spooler,CVE-2020-1048,7.8,High,445,In Progress,2026-11-18,2026-12-02
+web-uat-22.lab,10.50.9.112,Debian 12,UAT,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2022-0778,7.5,High,443,In Progress,2026-11-06,2026-11-20
+web-dev-28.lab,10.50.5.143,Ubuntu 24.04,DEV,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2017-3735,5.3,Medium,443,In Progress,2026-11-18,2026-12-18
+db-uat-17.lab,10.50.2.219,Debian 12,UAT,Customer Portal,Web Team,OpenSSH 9.2p1,CVE-2025-26465,6.8,Medium,22,In Progress,2026-11-08,2026-12-08
+web-uat-42.lab,10.50.9.125,Ubuntu 24.04,UAT,Customer Portal,Web Team,OpenSSH 9.6p1,CVE-2024-6387,8.1,High,22,Open,2026-11-10,2026-11-24
+web-uat-07.lab,10.50.2.82,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows Print Spooler,CVE-2021-1675,7.8,High,445,Open,2026-11-24,2026-12-08
+db-dev-01.lab,10.50.5.22,RHEL 9,DEV,Customer Portal,Web Team,OpenSSH 8.7p1,CVE-2025-26465,6.8,Medium,22,Verified,2026-10-08,2026-11-07
+api-uat-20.lab,10.50.2.87,Debian 12,UAT,Inventory Service,Operations,OpenSSH 9.2p1,CVE-2023-51384,5.5,Medium,22,Open,2026-11-05,2026-12-05
+db-dev-01.lab,10.50.5.22,RHEL 9,DEV,Customer Portal,Web Team,PostgreSQL 15.2,CVE-2023-5870,2.2,Low,5432,In Progress,2026-09-30,2026-11-29
+web-prod-33.lab,10.50.8.162,Windows Server 2012 R2,PROD,Payment API,Payments Team,Windows Print Spooler,CVE-2021-34527,8.8,High,445,Open,2026-11-13,2026-11-27
+db-uat-17.lab,10.50.2.219,Debian 12,UAT,Customer Portal,Web Team,PostgreSQL 15.2,CVE-2023-2455,5.4,Medium,5432,Open,2026-10-23,2026-11-22
+api-dev-13.lab,10.50.7.56,Debian 12,DEV,Payment API,Payments Team,Spring Framework 5.3.17,CVE-2022-22970,5.3,Medium,8080,Open,2026-10-24,2026-11-23
+web-dev-47.lab,10.50.8.183,Debian 12,DEV,Reporting Tool,Data Team,OpenSSH 9.2p1,CVE-2023-38408,9.8,Critical,22,Verified,2026-10-12,2026-10-19
+web-uat-03.lab,10.50.4.213,Ubuntu 24.04,UAT,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2020-1968,3.7,Low,443,In Progress,2026-10-08,2026-12-07
+db-dev-36.lab,10.50.1.129,Ubuntu 24.04,DEV,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-5870,2.2,Low,5432,In Progress,2026-10-18,2026-12-17
+web-uat-16.lab,10.50.6.123,Ubuntu 24.04,UAT,Inventory Service,Operations,Apache HTTP Server 2.4.49,CVE-2021-44224,8.2,High,80,In Progress,2026-11-10,2026-11-24
+db-uat-10.lab,10.50.5.212,Debian 12,UAT,Inventory Service,Operations,sudo 1.9.5p1,CVE-2021-3156,7.8,High,0,Open,2026-10-21,2026-11-04
+web-prod-40.lab,10.50.1.146,Debian 12,PROD,Inventory Service,Operations,OpenSSH 9.2p1,CVE-2023-38408,9.8,Critical,22,Verified,2026-10-23,2026-10-30
+api-dev-46.lab,10.50.3.68,Ubuntu 24.04,DEV,Inventory Service,Operations,Spring Framework 5.3.17,CVE-2022-22970,5.3,Medium,8080,In Progress,2026-11-10,2026-12-10
+web-uat-22.lab,10.50.9.112,Debian 12,UAT,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2017-3735,5.3,Medium,443,Resolved,2026-11-11,2026-12-11
+web-dev-28.lab,10.50.5.143,Ubuntu 24.04,DEV,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2020-1971,5.9,Medium,443,Open,2026-11-18,2026-12-18
+web-dev-30.lab,10.50.8.55,Windows Server 2012 R2,DEV,Inventory Service,Operations,Windows Print Spooler,CVE-2020-1048,7.8,High,445,In Progress,2026-10-29,2026-11-12
+web-prod-40.lab,10.50.1.146,Debian 12,PROD,Inventory Service,Operations,nginx 1.20.0,CVE-2021-23017,7.7,High,80,Verified,2026-11-17,2026-12-01
+web-prod-33.lab,10.50.8.162,Windows Server 2012 R2,PROD,Payment API,Payments Team,Windows SMBv1,CVE-2017-0145,8.8,High,445,Open,2026-11-23,2026-12-07
+api-uat-25.lab,10.50.5.82,Windows Server 2012 R2,UAT,HR System,Corporate IT,Windows Print Spooler,CVE-2021-34527,8.8,High,445,Open,2026-10-31,2026-11-14
+web-dev-18.lab,10.50.5.193,RHEL 9,DEV,Customer Portal,Web Team,Apache HTTP Server 2.4.49,CVE-2022-31813,9.8,Critical,80,Verified,2026-10-22,2026-10-29
+db-dev-36.lab,10.50.1.129,Ubuntu 24.04,DEV,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-5868,4.3,Medium,5432,Resolved,2026-09-30,2026-10-30
+web-uat-27.lab,10.50.1.218,Debian 12,UAT,Inventory Service,Operations,sudo 1.9.5p1,CVE-2023-28486,5.3,Medium,0,Open,2026-10-07,2026-11-06
+db-dev-23.lab,10.50.3.101,Windows Server 2012 R2,DEV,Payment API,Payments Team,Windows Print Spooler,CVE-2021-34527,8.8,High,445,Open,2026-10-21,2026-11-04
+web-uat-49.lab,10.50.4.111,RHEL 9,UAT,Payment API,Payments Team,OpenSSH 8.7p1,CVE-2023-38408,9.8,Critical,22,In Progress,2026-10-31,2026-11-07
+api-dev-13.lab,10.50.7.56,Debian 12,DEV,Payment API,Payments Team,Spring Framework 5.3.17,CVE-2023-20863,6.5,Medium,8080,Verified,2026-11-08,2026-12-08
+api-dev-13.lab,10.50.7.56,Debian 12,DEV,Payment API,Payments Team,Spring Framework 5.3.17,CVE-2022-22971,6.5,Medium,8080,Resolved,2026-11-15,2026-12-15
+db-dev-23.lab,10.50.3.101,Windows Server 2012 R2,DEV,Payment API,Payments Team,Windows Print Spooler,CVE-2020-1048,7.8,High,445,In Progress,2026-10-18,2026-11-01
+db-uat-10.lab,10.50.5.212,Debian 12,UAT,Inventory Service,Operations,sudo 1.9.5p1,CVE-2023-28486,5.3,Medium,0,Open,2026-11-08,2026-12-08
+web-uat-16.lab,10.50.6.123,Ubuntu 24.04,UAT,Inventory Service,Operations,Apache HTTP Server 2.4.49,CVE-2022-31813,9.8,Critical,80,Verified,2026-09-30,2026-10-07
+db-dev-36.lab,10.50.1.129,Ubuntu 24.04,DEV,Inventory Service,Operations,PostgreSQL 15.2,CVE-2023-39417,7.5,High,5432,Verified,2026-11-04,2026-11-18
+api-dev-46.lab,10.50.3.68,Ubuntu 24.04,DEV,Inventory Service,Operations,OpenSSH 9.6p1,CVE-2024-6387,8.1,High,22,Open,2026-10-19,2026-11-02
+db-dev-50.lab,10.50.8.201,Windows Server 2012 R2,DEV,Payment API,Payments Team,Windows SMBv1,CVE-2017-0145,8.8,High,445,Open,2026-10-08,2026-10-22
+api-uat-20.lab,10.50.2.87,Debian 12,UAT,Inventory Service,Operations,OpenSSH 9.2p1,CVE-2023-51385,6.5,Medium,22,Open,2026-10-04,2026-11-03
+web-dev-04.lab,10.50.9.243,Ubuntu 24.04,DEV,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2023-0286,7.4,High,443,In Progress,2026-11-09,2026-11-23
+api-prod-05.lab,10.50.9.29,Debian 12,PROD,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2025-26465,6.8,Medium,22,In Progress,2026-11-20,2026-12-20
+web-uat-49.lab,10.50.4.111,RHEL 9,UAT,Payment API,Payments Team,OpenSSH 8.7p1,CVE-2021-41617,7.0,High,22,Open,2026-11-10,2026-11-24
+db-dev-24.lab,10.50.9.45,Debian 12,DEV,Reporting Tool,Data Team,PostgreSQL 15.2,CVE-2023-5870,2.2,Low,5432,Open,2026-10-17,2026-12-16
+db-dev-44.lab,10.50.6.172,RHEL 9,DEV,HR System,Corporate IT,OpenSSH 8.7p1,CVE-2023-51385,6.5,Medium,22,Open,2026-10-10,2026-11-09
+web-prod-19.lab,10.50.7.150,Windows Server 2012 R2,PROD,Reporting Tool,Data Team,Windows SMBv1,CVE-2017-0145,8.8,High,445,Resolved,2026-10-20,2026-11-03
+db-uat-09.lab,10.50.8.115,RHEL 9,UAT,Payment API,Payments Team,PostgreSQL 16.0,CVE-2024-0985,8.0,High,5432,In Progress,2026-11-05,2026-11-19
+web-prod-19.lab,10.50.7.150,Windows Server 2012 R2,PROD,Reporting Tool,Data Team,Windows SMBv1,CVE-2017-0146,8.8,High,445,Open,2026-11-11,2026-11-25
+db-uat-10.lab,10.50.5.212,Debian 12,UAT,Inventory Service,Operations,sudo 1.9.5p1,CVE-2023-28487,5.3,Medium,0,Open,2026-10-29,2026-11-28
+web-dev-18.lab,10.50.5.193,RHEL 9,DEV,Customer Portal,Web Team,Apache HTTP Server 2.4.49,CVE-2021-42013,9.8,Critical,80,In Progress,2026-10-19,2026-10-26
+web-dev-30.lab,10.50.8.55,Windows Server 2012 R2,DEV,Inventory Service,Operations,Windows Print Spooler,CVE-2021-34527,8.8,High,445,Open,2026-10-03,2026-10-17
+api-prod-14.lab,10.50.4.84,Windows Server 2012 R2,PROD,HR System,Corporate IT,Windows Remote Desktop Services,CVE-2019-1182,9.8,Critical,3389,Verified,2026-10-10,2026-10-17
+api-uat-21.lab,10.50.2.224,RHEL 9,UAT,Reporting Tool,Data Team,OpenSSH 8.7p1,CVE-2024-6387,8.1,High,22,Open,2026-10-14,2026-10-28
+api-prod-05.lab,10.50.9.29,Debian 12,PROD,Payment API,Payments Team,Spring Framework 5.3.17,CVE-2022-22970,5.3,Medium,8080,In Progress,2026-11-14,2026-12-14
+web-uat-27.lab,10.50.1.218,Debian 12,UAT,Inventory Service,Operations,OpenSSH 9.2p1,CVE-2024-6387,8.1,High,22,In Progress,2026-10-05,2026-10-19
+web-uat-27.lab,10.50.1.218,Debian 12,UAT,Inventory Service,Operations,OpenSSH 9.2p1,CVE-2023-51385,6.5,Medium,22,Open,2026-11-10,2026-12-10
+web-uat-03.lab,10.50.4.213,Ubuntu 24.04,UAT,HR System,Corporate IT,OpenSSL 1.0.2k,CVE-2023-0286,7.4,High,443,In Progress,2026-10-18,2026-11-01
+web-dev-04.lab,10.50.9.243,Ubuntu 24.04,DEV,HR System,Corporate IT,OpenSSH 9.6p1,CVE-2025-26466,5.9,Medium,22,Verified,2026-11-13,2026-12-13
+web-uat-42.lab,10.50.9.125,Ubuntu 24.04,UAT,Customer Portal,Web Team,OpenSSL 1.0.2k,CVE-2020-1971,5.9,Medium,443,Open,2026-10-01,2026-10-31
+api-uat-15.lab,10.50.999.1,Debian 12,UAT,Payment API,Payments Team,OpenSSH 9.2p1,CVE-2025-26465,6.8,Medium,22,In Progress,2026-11-09,2026-12-09
+web-uat-49.lab,10.50.4.111,RHEL 9,UAT,Payment API,Payments Team,OpenSSL 1.0.2k,CVE-9999-00000,5.9,Medium,443,Resolved,2026-10-15,2026-11-14
+db-prod-08.lab,10.50.5.143,Windows Server 2012 R2,PROD,Customer Portal,Web Team,Windows Print Spooler,NOT-A-CVE,7.8,High,445,Open,2026-10-14,2026-10-28
+api-uat-26.lab,10.50.9.81,Windows Server 2012 R2,UAT,Payment API,Payments Team,Windows Print Spooler,CVE-2020-1048,7.8,High,445,Open,2026-11-13,2026-11-27

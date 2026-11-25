@@ -22,3 +22,5 @@ Thumbs.db
 
 # Docker
 *.pid
+
+vuln.db

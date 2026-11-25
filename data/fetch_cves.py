@@ -1,51 +1,37 @@
-# data/fetch_cves.py
 import json
-import random
 import time
 from pathlib import Path
-from catalog import (SOFTWARE)
 
 import requests
 
+from catalog import SOFTWARE
+
 URL = "https://services.nvd.nist.gov/rest/json/cves/2.0"
-random.seed(42)
-
-# How many CVEs to sample per severity. Real scans have far more
-# Medium/High than Critical, so the demo mix should too.
-WANTED = {"CRITICAL": 6, "HIGH": 14, "MEDIUM": 14, "LOW": 4}
 
 
-def call(params: dict) -> dict:
+def fetch(cve_id: str) -> dict | None:
     time.sleep(7)  # stay under the no-API-key rate limit
-    r = requests.get(URL, params=params, timeout=30)
-    r.raise_for_status()
-    return r.json()
-
-
-def parse(item: dict) -> dict | None:
-    cve = item["cve"]
+    r = requests.get(URL, params={"cveId": cve_id}, timeout=30)
+    if r.status_code != 200:
+        print(f"{cve_id}: HTTP {r.status_code}")
+        return None
+    vulns = r.json().get("vulnerabilities", [])
+    if not vulns:
+        print(f"{cve_id}: not found in NVD")
+        return None
+    cve = vulns[0]["cve"]
     metrics = cve.get("metrics", {})
     scored = metrics.get("cvssMetricV31") or metrics.get("cvssMetricV30")
     if not scored:
-        return None  # old CVEs often have no v3 score; skip them
-    desc = next((d["value"] for d in cve["descriptions"] if d["lang"] == "en"), "")
-    if "REJECT" in desc or not desc:
+        print(f"{cve_id}: no CVSS v3 score, skipping")
         return None
+    desc = next((d["value"] for d in cve["descriptions"] if d["lang"] == "en"), "")
     return {
-        "cve_id": cve["id"],
         "description": desc,
         "cvss_score": scored[0]["cvssData"]["baseScore"],
         "severity": scored[0]["cvssData"]["baseSeverity"],
         "source": "NVD",
     }
-
-
-def sample_severity(severity: str, count: int) -> list[dict]:
-    total = call({"cvssV3Severity": severity, "resultsPerPage": 1})["totalResults"]
-    start = random.randint(0, max(0, total - 100))
-    page = call({"cvssV3Severity": severity, "resultsPerPage": 100, "startIndex": start})
-    parsed = [p for p in map(parse, page["vulnerabilities"]) if p]
-    return random.sample(parsed, min(count, len(parsed)))
 
 
 if __name__ == "__main__":
