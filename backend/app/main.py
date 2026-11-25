@@ -8,7 +8,8 @@ from . import models
 from .database import Base, SessionLocal, engine, get_db
 from .services.importer import import_csv, seed_cves
 
-from .routers import assets
+from .routers import assets, dashboard
+
 
 Base.metadata.create_all(bind=engine)
 
@@ -22,6 +23,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(lifespan=lifespan)
 app.include_router(assets.router)
+app.include_router(dashboard.router)
 
 
 @app.post("/import")
