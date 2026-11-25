@@ -29,6 +29,7 @@ class Finding(Base):
     id = Column(Integer, primary_key=True)
     asset_id = Column(Integer, ForeignKey("assets.id"), nullable=False)
     cve_id = Column(String, ForeignKey("cves.cve_id"), nullable=False)
+    software = Column(String)
     port = Column(Integer)
     status = Column(String, default="Open")
     detected_date = Column(Date)

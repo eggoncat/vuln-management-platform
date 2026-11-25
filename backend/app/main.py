@@ -1,8 +1,27 @@
 # backend/app/main.py
-from fastapi import FastAPI
-from .database import Base, engine
+from contextlib import asynccontextmanager
+
+from fastapi import Depends, FastAPI, UploadFile
+from sqlalchemy.orm import Session
+
 from . import models
+from .database import Base, SessionLocal, engine, get_db
+from .services.importer import import_csv, seed_cves
 
 Base.metadata.create_all(bind=engine)
 
-app = FastAPI()
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    with SessionLocal() as db:
+        seed_cves(db)  # fill the cves table on startup
+    yield
+
+
+app = FastAPI(lifespan=lifespan)
+
+
+@app.post("/import")
+async def import_scan(file: UploadFile, db: Session = Depends(get_db)):
+    text = (await file.read()).decode("utf-8")
+    return import_csv(db, text)

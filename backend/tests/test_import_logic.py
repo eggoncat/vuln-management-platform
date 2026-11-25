@@ -1,6 +1,6 @@
 import pytest
 
-from app.services.import_logic import parse_scan_csv
+from backend.app.services.importer import parse_scan_csv
 
 
 def test_parse_scan_csv():
