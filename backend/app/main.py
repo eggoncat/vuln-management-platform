@@ -8,7 +8,7 @@ from . import models
 from .database import Base, SessionLocal, engine, get_db
 from .services.importer import import_csv, seed_cves
 
-from .routers import assets, dashboard, cves
+from .routers import assets, dashboard, cves, findings
 
 
 Base.metadata.create_all(bind=engine)
@@ -25,6 +25,7 @@ app = FastAPI(lifespan=lifespan)
 app.include_router(assets.router)
 app.include_router(dashboard.router)
 app.include_router(cves.router)
+app.include_router(findings.router)
 
 
 @app.post("/import")
