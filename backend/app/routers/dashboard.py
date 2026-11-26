@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 from .. import models
 from ..database import get_db
 from .assets import OPEN_STATUSES  # reuse the same definition of "open"
+from ..services.risk import risk_score
 
 router = APIRouter(prefix="/dashboard", tags=["dashboard"])
 
@@ -67,6 +68,31 @@ def summary(db: Session = Depends(get_db)):
     overdue_by_severity = {s: 0 for s in SEVERITY_ORDER}
     overdue_by_severity.update({sev: count for sev, count in overdue_sev_rows})
 
+    top_rows = (
+        db.query(models.Finding, models.CVE, models.Asset)
+        .join(models.CVE, models.Finding.cve_id == models.CVE.cve_id)
+        .join(models.Asset, models.Finding.asset_id == models.Asset.id)
+        .filter(is_open)
+        .all()
+    )
+    ranked = sorted(
+        (
+            {
+                "finding_id": f.id,
+                "cve_id": cve.cve_id,
+                "hostname": asset.hostname,
+                "environment": asset.environment,
+                "cvss": cve.cvss,
+                "risk_score": risk_score(cve.cvss, asset.environment),
+                "status": f.status,
+                "due_date": f.due_date,
+            }
+            for f, cve, asset in top_rows
+        ),
+        key=lambda r: (-r["risk_score"], r["due_date"]),
+    )[:10]
+
+
     return {
         "totals": {
             "assets": db.query(func.count(models.Asset.id)).scalar(),
@@ -77,4 +103,5 @@ def summary(db: Session = Depends(get_db)):
         "open_by_application": by_application,
         "by_status": by_status,
         "overdue": {"total": overdue_total, "by_severity": overdue_by_severity},
+        "top_risks": ranked,
     }

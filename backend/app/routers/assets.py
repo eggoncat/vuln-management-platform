@@ -6,6 +6,7 @@ from sqlalchemy.orm import Session
 
 from .. import models
 from ..database import get_db
+from ..services.risk import risk_score
 
 router = APIRouter(prefix="/assets", tags=["assets"])
 
@@ -75,6 +76,7 @@ def get_asset(asset_id: int, db: Session = Depends(get_db)):
                 "detected_date": f.detected_date,
                 "due_date": f.due_date,
                 "overdue": f.status in OPEN_STATUSES and f.due_date < today,
+                "risk_score": risk_score(cve.cvss, asset.environment),
             }
             for f, cve in rows
         ],
