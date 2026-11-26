@@ -4,6 +4,7 @@ import {
   ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from "recharts";
 import { getJSON } from "../api";
+import { Link } from "react-router-dom";
 
 const SEVERITY_COLORS = {
   Critical: "#dc2626", High: "#ea580c", Medium: "#ca8a04", Low: "#16a34a",
@@ -119,7 +120,7 @@ export default function Dashboard() {
           <tbody>
             {data.top_risks.map((r) => (
               <tr key={r.finding_id}>
-                <td>{r.cve_id}</td>
+                <td><Link to={`/cves/${r.cve_id}`}>{r.cve_id}</Link></td>
                 <td>{r.hostname}</td>
                 <td>{r.environment}</td>
                 <td>{r.cvss}</td>

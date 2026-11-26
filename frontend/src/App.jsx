@@ -2,6 +2,8 @@ import { NavLink, Route, Routes } from "react-router-dom";
 import Dashboard from "./pages/Dashboard.jsx";
 import Assets from "./pages/Assets.jsx";
 import AssetDetail from "./pages/AssetDetail.jsx";
+import CVEs from "./pages/CVEs.jsx";
+import CVEDetail from "./pages/CVEDetail.jsx";
 
 export default function App() {
   return (
@@ -11,6 +13,7 @@ export default function App() {
         <nav>
           <NavLink to="/" end>Dashboard</NavLink>
           <NavLink to="/assets">Assets</NavLink>
+          <NavLink to="/cves">CVEs</NavLink>
         </nav>
         <span className="demo-tag">Synthetic demo data</span>
       </header>
@@ -19,6 +22,8 @@ export default function App() {
           <Route path="/" element={<Dashboard />} />
           <Route path="/assets" element={<Assets />} />
           <Route path="/assets/:id" element={<AssetDetail />} />
+          <Route path="/cves" element={<CVEs />} />
+          <Route path="/cves/:id" element={<CVEDetail />} />
         </Routes>
       </main>
     </>

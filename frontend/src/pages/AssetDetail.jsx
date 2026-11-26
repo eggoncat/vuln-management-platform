@@ -53,7 +53,7 @@ export default function AssetDetail() {
           <tbody>
             {asset.findings.map((f) => (
               <tr key={f.id}>
-                <td>{f.cve_id}</td>
+                <td><Link to={`/cves/${f.cve_id}`}>{f.cve_id}</Link></td>
                 <td>
                   <span className="badge" style={{ background: SEVERITY_COLORS[f.severity] }}>
                     {f.severity}
