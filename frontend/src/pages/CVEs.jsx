@@ -59,7 +59,7 @@ export default function CVEs() {
                     {c.severity}
                   </span>
                 </td>
-                <td>{c.cvss}</td>
+                <td>{c.cvss.toFixed(1)}</td>
                 <td>{c.affected_assets}</td>
                 <td><strong>{c.open_findings}</strong></td>
               </tr>

@@ -59,7 +59,7 @@ export default function AssetDetail() {
                     {f.severity}
                   </span>
                 </td>
-                <td>{f.cvss}</td>
+                <td>{f.cvss.toFixed(1)}</td>
                 <td><strong>{f.risk_score}</strong></td>
                 <td>{f.software}</td>
                 <td>{f.port === 0 ? "local" : f.port}</td>

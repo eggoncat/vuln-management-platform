@@ -81,7 +81,7 @@ export default function Dashboard() {
         <div className="panel">
           <h2>All findings by status</h2>
           <ResponsiveContainer width="100%" height={260}>
-            <PieChart>
+            <PieChart margin={{ top: 20, right: 20, bottom: 0, left: 20 }}>
               <Pie data={status} dataKey="value" nameKey="name" outerRadius={90} label>
                 {status.map((r) => <Cell key={r.name} fill={STATUS_COLORS[r.name]} />)}
               </Pie>

@@ -40,7 +40,7 @@ export default function CVEDetail() {
         </span>
       </h1>
       <p className="hint">
-        CVSS {cve.cvss} | <a href={cve.nvd_url} target="_blank" rel="noreferrer">View on NVD</a>
+        CVSS {cve.cvss.toFixed(1)} | <a href={cve.nvd_url} target="_blank" rel="noreferrer">View on NVD</a>
       </p>
       <div className="panel">
         <p>{cve.description}</p>

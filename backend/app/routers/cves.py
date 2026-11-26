@@ -26,7 +26,7 @@ def list_cves(db: Session = Depends(get_db)):
             func.count(func.distinct(models.Finding.asset_id)),
             open_count,
         )
-        .outerjoin(models.Finding, models.Finding.cve_id == models.CVE.cve_id)
+        .join(models.Finding, models.Finding.cve_id == models.CVE.cve_id)
         .group_by(models.CVE.cve_id)
         .order_by(models.CVE.cvss.desc(), models.CVE.cve_id)
         .all()
