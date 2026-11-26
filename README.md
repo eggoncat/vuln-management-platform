@@ -15,6 +15,17 @@ remediation tracking and a simple risk-prioritisation model.
 > CVSS scores are public information from the NVD. No real organisational
 > data or scan results were used.
 
+## Screenshots
+
+| Dashboard | Asset detail |
+|---|---|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Asset detail](docs/screenshots/asset-detail.png) |
+
+| CVE detail | Import summary |
+|---|---|
+| ![CVE detail](docs/screenshots/cve-detail.png) | ![Import](docs/screenshots/import.png) |
+
+
 ## Features
 
 - **Scan import:** upload a CSV. Each row is checked for a valid IP address,
