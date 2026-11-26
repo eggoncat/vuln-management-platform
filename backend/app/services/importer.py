@@ -14,6 +14,10 @@ CVE_PATTERN = re.compile(r"^CVE-\d{4}-\d{4,}$")
 # importer.py -> services -> app -> backend -> repo root
 CACHE_PATH = Path(__file__).resolve().parents[3] / "data" / "cve_cache.json"
 VALID_STATUSES = {"Open", "In Progress", "Resolved", "Verified"}
+REQUIRED_COLUMNS = {
+    "hostname", "ip", "os", "environment", "application", "owner",
+    "cve_id", "port", "status", "detected_date", "due_date",
+}
 
 
 def seed_cves(db: Session) -> None:

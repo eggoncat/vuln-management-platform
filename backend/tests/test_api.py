@@ -76,4 +76,15 @@ def test_cve_detail_lists_affected_assets(client, db):
     assert data["remediation_status"]["total_findings"] == 1
     assert data["affected_assets"][0]["hostname"] == "web-prod-01.lab"
     assert data["affected_applications"][0]["application"] == "Customer Portal"
-    
+
+def test_import_rejects_csv_with_missing_columns(client):
+    r = client.post("/import", files={"file": ("bad.csv", "hostname,ip\nweb-01,10.0.0.1\n", "text/csv")})
+    assert r.status_code == 400
+    assert "Missing columns" in r.json()["detail"]
+
+
+def test_import_endpoint_accepts_valid_csv(client):
+    from tests.conftest import make_csv, make_row
+    r = client.post("/import", files={"file": ("scan.csv", make_csv([make_row()]), "text/csv")})
+    assert r.status_code == 200
+    assert r.json()["imported"] == 1
