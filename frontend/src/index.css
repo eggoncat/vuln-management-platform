@@ -18,3 +18,11 @@ table { width: 100%; border-collapse: collapse; font-size: 14px; }
 th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e5e7eb; }
 th { color: #6b7280; font-weight: 600; }
 .error { color: #b91c1c; }
+
+.filters { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.filters input, .filters select { padding: 6px 10px; border: 1px solid #d1d5db; border-radius: 6px; }
+a { color: #2563eb; }
+.badge { color: #fff; font-size: 12px; padding: 2px 8px; border-radius: 10px; }
+.badge.overdue { background: #7c3aed; margin-left: 6px; }
+button { margin-right: 6px; padding: 4px 10px; border: 1px solid #d1d5db; border-radius: 6px; background: #fff; cursor: pointer; }
+button:hover { background: #f3f4f6; }

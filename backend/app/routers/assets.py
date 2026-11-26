@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 from .. import models
 from ..database import get_db
 from ..services.risk import risk_score
+from ..services.remediation import ALLOWED_TRANSITIONS
 
 router = APIRouter(prefix="/assets", tags=["assets"])
 
@@ -77,6 +78,7 @@ def get_asset(asset_id: int, db: Session = Depends(get_db)):
                 "due_date": f.due_date,
                 "overdue": f.status in OPEN_STATUSES and f.due_date < today,
                 "risk_score": risk_score(cve.cvss, asset.environment),
+                "allowed_next_statuses": sorted(ALLOWED_TRANSITIONS.get(f.status, set())),
             }
             for f, cve in rows
         ],
